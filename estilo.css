@@ -1,0 +1,18 @@
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100vh; min-height: 100svh; padding: 16px; display: grid; place-items: center; color: #f7f1e7; background: radial-gradient(ellipse at center,#282724,#151515 65%); font: 16px "DM Sans",system-ui,sans-serif }
+main { width: min(100%,420px); height: 378px; border: 1px solid #66583f; border-radius: 22px; padding: 28px; background: linear-gradient(135deg,#302e29,#222221 65%); box-shadow: 0 18px 60px #0005; display: flex; flex-direction: column; justify-content: center }
+header { display:flex; align-items:center; gap:12px; color:#dfc499; font-size:11px; font-weight:700; letter-spacing:.18em; text-transform:uppercase }
+header::after {content:""; flex:1; height:1px; background:#675942}
+h1 { font-size:clamp(26px,6vw,34px); line-height:1.1; margin:22px 0 8px; overflow-wrap:anywhere }
+p {color:#cec8bd; margin:0 0 20px}
+label {display:block; margin-bottom:7px; font-size:14px}
+input,button { width:100%; font:inherit; border-radius:9px; padding:12px 14px }
+input { background:#1b1b1a; color:white; border:1px solid #736b5c }
+button { background:#e6ca98; color:#24201b; border:0; font-weight:700; cursor:pointer }
+#error {font-size:13px; color:#ffbfaf; min-height:24px; margin:2px 0}
+.grid {display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; max-width:300px; width:100%; margin:0 auto 16px}
+.grid span {border:1px dashed #857d6c; border-radius:50%; aspect-ratio:1; display:grid; place-items:center; color:#27231e; font-weight:800}
+.grid .feito {background:#e6ca98; border:3px double #514635}
+footer {display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:13px; color:#cdc4b5}
+a {color:#ecd3a8}
+:focus-visible {outline:3px solid #ffdf8c; outline-offset:2px}
