@@ -32,7 +32,7 @@ const clientes = [
   { id: "156039", nome: "Marcia", compras: 1 },
   { id: "738938", nome: "Ryan", compras: 1 },
   { id: "521627", nome: "Marcelo", compras: 1 },
-  { id: "795983", nome: "Example", compras: 1 },
+  { id: "795983", nome: "Raphael", compras: 1 },
   { id: "790337", nome: "Example", compras: 1 },
   { id: "336308", nome: "Example", compras: 1 },
   { id: "250525", nome: "Example", compras: 1 },
