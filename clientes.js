@@ -1,6 +1,6 @@
 // Cada ID é único. Edite o nome e a quantidade de compras (0 a 10).
 const clientes = [
-  { id: "886473", nome: "Cris", compras: 1 },
+  { id: "886473", nome: "Cris", compras: 3 },
   { id: "725952", nome: "Vitória", compras: 1 },
   { id: "679937", nome: "Ana Julia", compras: 1 },
   { id: "483944", nome: "Daniele", compras: 1 },
@@ -43,10 +43,10 @@ const clientes = [
   { id: "958208", nome: "Mariana", compras: 1 },
   { id: "484147", nome: "Sonia", compras: 1 },
   { id: "719800", nome: "Karen", compras: 1 },
-  { id: "102219", nome: "Example", compras: 1 },
-  { id: "639321", nome: "Example", compras: 1 },
-  { id: "865823", nome: "Example", compras: 1 },
-  { id: "578970", nome: "Example", compras: 1 },
+  { id: "102219", nome: "Tulio", compras: 1 },
+  { id: "639321", nome: "Camilly", compras: 1 },
+  { id: "865823", nome: "Mirella", compras: 1 },
+  { id: "578970", nome: "Mitchell", compras: 1 },
   { id: "401091", nome: "Example", compras: 1 },
   { id: "135216", nome: "Example", compras: 1 },
   { id: "772974", nome: "Example", compras: 1 },
